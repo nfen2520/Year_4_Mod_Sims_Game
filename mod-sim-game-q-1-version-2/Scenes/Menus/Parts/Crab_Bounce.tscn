@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://chbcf20l1ps5q"]
+
+[ext_resource type="Texture2D" uid="uid://b8incp6kwiqwo" path="res://Assets/Art/pixil-frame-0.png" id="1_bvgyf"]
+[ext_resource type="Script" uid="uid://bokcqnbwigapd" path="res://Scripts/Menus/Parts/Crab_Bounce.gd" id="2_7troe"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_et0ak"]
+atlas = ExtResource("1_bvgyf")
+region = Rect2(0, 0, 24, 15)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kclpp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_et0ak")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="CrabBounce" type="AnimatedSprite2D" unique_id=1538450300 node_paths=PackedStringArray("shape")]
+scale = Vector2(5.1, 5.1)
+sprite_frames = SubResource("SpriteFrames_kclpp")
+script = ExtResource("2_7troe")
+shape = [null, null]

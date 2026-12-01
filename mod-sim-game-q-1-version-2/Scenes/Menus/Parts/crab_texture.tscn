@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://sit112xsfn0j"]
+
+[ext_resource type="Texture2D" uid="uid://b8incp6kwiqwo" path="res://Assets/Art/pixil-frame-0.png" id="1_iov08"]
+
+[node name="CrabTexture" type="TextureRect" unique_id=1934771977]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -959.0
+offset_top = 456.0
+offset_right = -768.0
+offset_bottom = 579.0
+grow_horizontal = 0
+texture = ExtResource("1_iov08")
