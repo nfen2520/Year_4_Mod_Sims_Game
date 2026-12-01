@@ -112,9 +112,6 @@ func _on_player_reach_body_entered(body):
 		path = body.collect()
 		dialogue = true
 		interact.display(body.display_text)
-
-	if body is Placeholder:
-		body.collect()
 func _on_player_reach_body_exited(body):
 	if body is Dialogue:
 		path = null
@@ -133,4 +130,6 @@ func _on_area_3d_body_entered(body):
 	if body is Telewe:
 		body.collect()
 	if body is Collectionable:
+		body.collect()
+	if body is Placeholder:
 		body.collect()

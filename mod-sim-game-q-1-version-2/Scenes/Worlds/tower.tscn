@@ -37,7 +37,7 @@ volumetric_fog_albedo = Color(0.24351591, 0.07531486, 0.07531486, 1)
 
 [sub_resource type="Resource" id="Resource_km1lx"]
 script = ExtResource("7_801kb")
-jsonsrc = "res://Scenes/Dialogue/Intro_Die.json"
+jsonsrc = "res://Assets/Text/Intro_Die.json"
 metadata/_custom_type_script = "uid://bqy73c6njpvq3"
 
 [sub_resource type="Resource" id="Resource_kclpp"]
@@ -112,6 +112,21 @@ condition = Array[ExtResource("6_pcxnb")]([ExtResource("14_o385r")])
 outcome = SubResource("Resource_8jpo6")
 metadata/_custom_type_script = "uid://b4mnktbvbsywn"
 
+[sub_resource type="Resource" id="Resource_1p406"]
+script = ExtResource("11_c01qq")
+scene = 4
+metadata/_custom_type_script = "uid://c8rja1civjbhk"
+
+[sub_resource type="Resource" id="Resource_lt41s"]
+script = ExtResource("10_810va")
+world = SubResource("Resource_1p406")
+metadata/_custom_type_script = "uid://byc2o40s28y72"
+
+[sub_resource type="Resource" id="Resource_lp6yr"]
+script = ExtResource("8_jff7c")
+outcome = SubResource("Resource_lt41s")
+metadata/_custom_type_script = "uid://b4mnktbvbsywn"
+
 [node name="Tower" type="Node3D" unique_id=857543120 node_paths=PackedStringArray("spawn")]
 script = ExtResource("1_w7wr7")
 spawn = NodePath("Marker3D")
@@ -161,4 +176,9 @@ Condition_Resource = SubResource("Resource_e1vb3")
 
 [node name="StaticBody3D" parent="." unique_id=766753295 instance=ExtResource("17_kmb8k")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.221138, 0.19658744, -3.5362463)
+state = "You need"
 Condition_Resource = SubResource("Resource_xlqcp")
+
+[node name="PortalToScene3" parent="." unique_id=1865707797 instance=ExtResource("9_8j68c")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.541596, -0.15127754, 9.632261)
+Condition_Resource = SubResource("Resource_lp6yr")

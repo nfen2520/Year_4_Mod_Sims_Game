@@ -4,6 +4,7 @@ extends Node3D
 @export var world1 : PackedScene
 @export var world2 : PackedScene
 @export var world3 : PackedScene
+@export var world4 : PackedScene
 @export var player_scene : PackedScene
 @export var main_menu : PackedScene
 var current : Node3D = null
@@ -30,6 +31,9 @@ func change_scene(world):
 	elif world == 3:
 		load_scene(world3)
 		current_world = 3
+	elif world == 4:
+		load_scene(world4)
+		current_world = 4
 
 func load_scene(arg: PackedScene):
 	var new_world = arg.instantiate()

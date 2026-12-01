@@ -6,7 +6,8 @@ enum world{
 	world0 = 0,
 	world1 = 1,
 	world2 = 2,
-	world3 =3
+	world3 = 3,
+	world4 = 4
 }
 
 @export var me : world

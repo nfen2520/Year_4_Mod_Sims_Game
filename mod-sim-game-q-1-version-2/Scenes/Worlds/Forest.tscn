@@ -8,16 +8,16 @@
 [ext_resource type="Resource" uid="uid://b5mw5uh7ejtvm" path="res://Scripts/Resources/Standard/world_selects/World_0.tres" id="5_ujaao"]
 [ext_resource type="Script" uid="uid://b4mnktbvbsywn" path="res://Scripts/Resources/Conditions/Conditions.gd" id="6_0ee7v"]
 
-[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_ajwj3"]
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_0a05u"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
 ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
 
-[sub_resource type="Sky" id="Sky_o4o7s"]
-sky_material = SubResource("ProceduralSkyMaterial_ajwj3")
+[sub_resource type="Sky" id="Sky_j7aum"]
+sky_material = SubResource("ProceduralSkyMaterial_0a05u")
 
-[sub_resource type="Environment" id="Environment_pc856"]
+[sub_resource type="Environment" id="Environment_85xud"]
 background_mode = 2
-sky = SubResource("Sky_o4o7s")
+sky = SubResource("Sky_j7aum")
 glow_enabled = true
 
 [sub_resource type="Resource" id="Resource_ud7qa"]
@@ -953,10 +953,10 @@ script = ExtResource("1_3xaso")
 spawn = NodePath("Marker3D")
 me = 1
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1774286599]
-environment = SubResource("Environment_pc856")
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1046621132]
+environment = SubResource("Environment_85xud")
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1247345935]
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=669367500]
 transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
 shadow_enabled = true
 
