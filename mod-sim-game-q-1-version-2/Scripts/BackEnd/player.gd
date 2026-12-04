@@ -92,7 +92,6 @@ func _on_pause_menu_save() -> void:
 	dict["scene"] = id
 	dict["player_pos"] = player.position
 	EventBus.save_data.emit(dict)
-	pass # Replace with function body.
 
 
 func _on_pause_menu_pause():

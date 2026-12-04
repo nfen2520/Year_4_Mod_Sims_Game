@@ -16,6 +16,7 @@ var cond : Array = []
 func _ready():
 	EventBus.save_scene.connect(store)
 	EventBus.picked_up.connect(score)
+	SceneLoader.load_finished.connect(player_load)
 	dict["score"] = 0
 	
 func change_scene(world):
@@ -48,6 +49,8 @@ func load_scene(arg: PackedScene):
 func remove_current():
 	if current:
 		current.queue_free()
+func player_load():
+	pass
 
 func store(who, who2, what):
 	if dict.has(who):

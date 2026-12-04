@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://6q5rkb0wsyx3" path="res://Scripts/Menus/main_menu.gd" id="1_aur2u"]
 [ext_resource type="Texture2D" uid="uid://cr1udw86skljf" path="res://Assets/Art/pixil-frame-0 (1).png" id="2_5wi6m"]
+[ext_resource type="Resource" uid="uid://fd6x0b42ysv4" path="res://Scripts/Resources/Standard/world_selects/World_0_ID.tres" id="2_chkef"]
 [ext_resource type="Theme" uid="uid://cyr1bxl2qb5ju" path="res://Assets/Themes/Theme_1_Red.tres" id="3_chkef"]
 [ext_resource type="PackedScene" uid="uid://0nad4xxqytdg" path="res://Scenes/Menus/Parts/bounce_crab.tscn" id="5_5wi6m"]
 
@@ -16,6 +17,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_aur2u")
+initial_scene = ExtResource("2_chkef")
 
 [node name="TextureRect5" type="TextureRect" parent="." unique_id=1605125953]
 layout_mode = 1

@@ -18,6 +18,7 @@
 [ext_resource type="Script" uid="uid://rvs3me5ps17x" path="res://Scripts/Resources/Outcomes/Outcome_Test_1.gd" id="16_oygck"]
 [ext_resource type="PackedScene" uid="uid://074nntd3hgrr" path="res://Scenes/Collectables/Collectable_body.tscn" id="17_kmb8k"]
 [ext_resource type="Script" uid="uid://b1vmupg4beiyk" path="res://Scripts/Resources/Outcomes/Collection.gd" id="18_7lart"]
+[ext_resource type="PackedScene" uid="uid://bvfpkendh4ai8" path="res://Scenes/Player/player.tscn" id="19_oxjxn"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_cejfp"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -182,3 +183,6 @@ Condition_Resource = SubResource("Resource_xlqcp")
 [node name="PortalToScene3" parent="." unique_id=1865707797 instance=ExtResource("9_8j68c")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.541596, -0.15127754, 9.632261)
 Condition_Resource = SubResource("Resource_lp6yr")
+
+[node name="Player" parent="." unique_id=1186603845 instance=ExtResource("19_oxjxn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.011352, -0.15127754, -0.11903143)

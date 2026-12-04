@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://l1dhtqji1d6x"]
+
+[ext_resource type="Texture2D" uid="uid://4q335xxs2p" path="res://icon.svg" id="1_n0r7v"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_n0r7v"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_kidjj"]
+sky_material = SubResource("ProceduralSkyMaterial_n0r7v")
+
+[sub_resource type="Environment" id="Environment_65pcf"]
+background_mode = 2
+sky = SubResource("Sky_kidjj")
+glow_enabled = true
+
+[node name="Node3D" type="Node3D" unique_id=404110194]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1132839178]
+environment = SubResource("Environment_65pcf")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1527219025]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=332580435]
+texture = ExtResource("1_n0r7v")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=2039273137]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.0054214)

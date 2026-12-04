@@ -19,6 +19,7 @@ config/icon="uid://b8incp6kwiqwo"
 
 EventBus="*uid://oa7igs387ug3"
 WorldRoot="*uid://q2bhx334ymou"
+SceneLoader="*uid://cc7v6j7ciab7u"
 
 [display]
 
@@ -29,6 +30,7 @@ window/stretch/aspect="expand"
 
 folder_colors={
 "res://Assets/": "blue",
+"res://FromTest/": "purple",
 "res://Old-Unused/": "gray",
 "res://Old-Unused/Old Scenes/": "green",
 "res://Old-Unused/Old Scripts/": "yellow",

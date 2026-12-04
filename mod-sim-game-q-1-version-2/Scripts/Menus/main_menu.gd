@@ -9,11 +9,11 @@ enum World{
 	}
 
 
-@export var world : World
+@export var initial_scene: WorldInfo
 
 func _on_start_pressed():
-	WorldRoot.create_game(true)
-	queue_free()
+	SceneLoader.load_scene(initial_scene)
+
 
 
 func _on_exit_pressed():
